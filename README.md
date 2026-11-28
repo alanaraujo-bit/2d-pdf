@@ -1,34 +1,42 @@
 <p align="center">
-  <a href="https://2dtecnologia.com">
-    <img alt="2D Tecnologia" src="docs/brand/2d-tecnologia-logo.png" width="180">
-  </a>
+  <img src="docs/images/banner.png" alt="2D PDF — leitor e editor de PDF para Windows, da 2D Tecnologia" width="100%">
 </p>
 
 <p align="center">
-  <img src="assets/app-icon/hicolor/256x256/apps/com.tecnologia2d.pdf2d.png" width="128" height="128" alt="Ícone do 2D PDF: a marca 2D sobre a palavra PDF, em um bloco azul">
+  <a href="https://github.com/alanaraujo-bit/2d-pdf/releases/latest"><img src="https://img.shields.io/github/v/release/alanaraujo-bit/2d-pdf?style=flat-square&label=vers%C3%A3o&color=005AAB" alt="Versão"></a>
+  <a href="https://github.com/alanaraujo-bit/2d-pdf/releases"><img src="https://img.shields.io/github/downloads/alanaraujo-bit/2d-pdf/total?style=flat-square&label=downloads&color=005AAB" alt="Downloads"></a>
+  <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-005AAB?style=flat-square" alt="Windows 10 e 11">
+  <a href="LICENSE-MIT"><img src="https://img.shields.io/badge/licen%C3%A7a-MIT%20%2F%20Apache%202.0-102B66?style=flat-square" alt="Licença"></a>
+  <a href="https://github.com/alanaraujo-bit/2d-pdf/stargazers"><img src="https://img.shields.io/github/stars/alanaraujo-bit/2d-pdf?style=flat-square&label=estrelas&color=102B66" alt="Estrelas"></a>
 </p>
 
-<h1 align="center">2D PDF</h1>
+<h3 align="center">Leia, edite, assine e proteja PDFs. Em português.</h3>
 
 <p align="center">
-  <b>Leitor e editor de PDF rápido, leve e em português, da 2D Tecnologia.</b><br>
-  Leia, organize, combine, divida, preencha, assine e proteja PDFs em um aplicativo nativo para Windows,<br>
-  com instalador profissional e atualização automática.
-</p>
-
-<p align="center">
-  <a href="https://github.com/alanaraujo-bit/2d-pdf/releases/latest"><img alt="Baixar a versão mais recente" src="https://img.shields.io/github/v/release/alanaraujo-bit/2d-pdf?style=for-the-badge&label=Baixar&color=005AAB"></a>
-  <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-102B66?style=for-the-badge">
-  <img alt="Sem conta e sem telemetria" src="https://img.shields.io/badge/sem%20conta-sem%20telemetria-2B8FE6?style=for-the-badge">
+  Um leitor e editor de PDF nativo para Windows: rápido, privado, com temas claro e escuro<br>
+  e que se atualiza sozinho. Feito pela <a href="https://2dtecnologia.com/">2D Tecnologia</a>.
 </p>
 
 <p align="center">
-  <a href="https://2dtecnologia.com"><b>2dtecnologia.com</b></a> ·
-  <a href="https://github.com/alanaraujo-bit/2d-pdf/releases/latest">Downloads</a> ·
-  <a href="https://wa.me/5531997788973">Suporte</a>
+  <a href="https://github.com/alanaraujo-bit/2d-pdf/releases/latest/download/2D-PDF-Setup.msi"><img src="docs/images/botao-download.png" alt="Baixar para Windows" width="280"></a>
 </p>
 
----
+<p align="center">
+  <sub>Gratuito · Sem conta e sem anúncios · Instala sem administrador · <a href="https://github.com/alanaraujo-bit/2d-pdf/releases/latest">Todas as versões</a></sub>
+</p>
+
+<br>
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/images/app-claro.png" alt="2D PDF no tema claro"></td>
+    <td width="50%"><img src="docs/images/app-escuro.png" alt="2D PDF no tema escuro"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Tema claro</sub></td>
+    <td align="center"><sub>Tema escuro</sub></td>
+  </tr>
+</table>
 
 ## Destaques
 
@@ -46,7 +54,7 @@
 
 ## Instalação (Windows)
 
-1. Baixe **`pdf2d-<versão>-windows-x64.msi`** em [Releases](https://github.com/alanaraujo-bit/2d-pdf/releases/latest).
+1. Baixe o **[instalador](https://github.com/alanaraujo-bit/2d-pdf/releases/latest/download/2D-PDF-Setup.msi)** (`2D-PDF-Setup.msi`, sempre a versão mais recente).
 2. Abra o arquivo e siga o instalador. Você escolhe:
    - **Somente para mim** (não precisa de administrador) ou **para todos os usuários**;
    - a pasta de instalação;

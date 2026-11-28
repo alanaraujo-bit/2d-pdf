@@ -56,6 +56,8 @@ jobs:
         shell: pwsh
         run: |
           Set-Location dist/release
+          # A fixed name for the README's "Baixar para Windows" button (latest/download/2D-PDF-Setup.msi).
+          Copy-Item "pdf2d-${{ steps.version.outputs.version }}-windows-x64.msi" '2D-PDF-Setup.msi'
           Get-ChildItem -File | Where-Object { $_.Extension -in '.msi', '.zip' } |
             ForEach-Object { "{0}  {1}" -f (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLower(), $_.Name } |
             Set-Content -Encoding ascii SHA256SUMS.txt
