@@ -193,3 +193,16 @@ resampled with its mask like any other image. Covered by
 | #5178 | Read OpenType-wrapped CFF programs for embedded simple fonts. | `open_type_cff_simple_font` |
 | #5199 | Preserve gray under nonseparable Color blending in vello_cpu. | `nonseparable_gray` |
 | #5228 | Blend supported isolated DeviceCMYK groups in their ink space. | `raster::tests::isolated_cmyk_groups` |
+
+## craft-update
+
+`vendor/craft-update` is craft-update 0.1.0 from craft-libs at `0a6e42b8` (MIT OR Apache-2.0, licence
+files alongside), wired in through `[patch."https://github.com/storytold/craft-libs"]` in the root
+`Cargo.toml`. 2D PDF's changes:
+
+- `src/detect.rs`: a Windows Installer entry is the app's when its Publisher is `App::developer`
+  ("2D Tecnologia"), not a fixed company name.
+- `src/msi_copy.rs`: the recorded install folder is read from `HKCU\Software\<developer>\<app>`.
+- `src/self_update/detect.rs`: unsigned Windows copies may update themselves; the downloaded
+  installer must still match the SHA-256 in the release's `SHA256SUMS.txt`. Restore the signature
+  check once releases are Authenticode-signed.

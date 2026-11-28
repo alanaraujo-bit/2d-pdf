@@ -5598,3 +5598,34 @@ document scrollbar width	Wide	Larga
 	user slice	fatia do usuário
 	…	…
 	↑↓ navigate  Enter run  Esc close	↑↓ navegar  Enter executar  Esc fechar
+	All releases are listed at	Todas as versões estão em
+	Cannot auto-update this installation type. Please download manually.	Este tipo de instalação não se atualiza sozinho. Baixe a nova versão manualmente.
+	Check Now	Verificar agora
+	Checking for updates…	Verificando atualizações…
+	Could not reach api.github.com: connection timed out.	Não foi possível acessar api.github.com: a conexão expirou.
+	Couldn't start the update ({error})	Não foi possível iniciar a atualização ({error})
+	GitHub's request limit was reached. Try again later.	O limite de consultas ao GitHub foi atingido. Tente novamente mais tarde.
+	Installing…	Instalando…
+	Not enough disk space to install the update.	Não há espaço em disco suficiente para instalar a atualização.
+	Release Notes	Notas da versão
+	Restart to Update	Reiniciar para atualizar
+	Save and Update	Salvar e atualizar
+	Save or close your open work first	Salve ou feche seus documentos abertos primeiro
+	Save or close your open work first; the update restarts the app.	Salve ou feche seus documentos abertos primeiro; a atualização reinicia o aplicativo.
+	Saving your work…	Salvando seus documentos…
+	The update check failed.	A verificação de atualizações falhou.
+	The update could not be installed: {reason}	Não foi possível instalar a atualização: {reason}
+	The update could not be installed: …	Não foi possível instalar a atualização: …
+	The update failed unexpectedly.	A atualização falhou inesperadamente.
+	The update is installed. Close {app} to finish; it restarts by itself.	A atualização foi instalada. Feche o {app} para concluir; ele reinicia sozinho.
+	The update is installed…	A atualização foi instalada…
+	The update stopped unexpectedly.	A atualização parou inesperadamente.
+	Update and Restart	Atualizar e reiniciar
+	Update available	Atualização disponível
+	Update ready. Close {app} to install it.	Atualização pronta. Feche o {app} para instalá-la.
+	Updates have not been checked yet.	Ainda não houve verificação de atualizações.
+	What's New	Novidades
+	Windows Installer	Windows Installer
+	{app} updated to {version}.	{app} atualizado para a versão {version}.
+	{app} {running} is the newest version.	O {app} {running} é a versão mais recente.
+	{app} {version} is available. You have {running}.	O {app} {version} está disponível. Você tem a versão {running}.

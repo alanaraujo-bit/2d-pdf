@@ -2442,7 +2442,6 @@ dependencies = [
 [[package]]
 name = "craft-update"
 version = "0.1.0"
-source = "git+https://github.com/storytold/craft-libs?rev=0a6e42b80bfd586aee6ee1144aa98cf1ea37a844#0a6e42b80bfd586aee6ee1144aa98cf1ea37a844"
 dependencies = [
  "chrono",
  "craft-host",
@@ -6150,7 +6149,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "craft",
  "craft-update",
@@ -6175,7 +6174,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-a11y"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "pdf2d-content",
  "pdf2d-cos",
@@ -6186,7 +6185,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-annot"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "hayro-syntax",
  "pdf2d-cos",
@@ -6199,7 +6198,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-audit"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "pdf2d-content",
  "pdf2d-cos",
@@ -6210,7 +6209,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-automation"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "base64 0.23.1",
  "craft",
@@ -6239,7 +6238,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-cli"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "base64 0.23.1",
  "craft",
@@ -6257,11 +6256,11 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-compare"
-version = "1.0.1"
+version = "1.0.2"
 
 [[package]]
 name = "pdf2d-content"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "craft-pdf",
  "hayro-syntax",
@@ -6269,7 +6268,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-cos"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "craft-pdf",
  "hayro-syntax",
@@ -6283,7 +6282,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-create"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "craft-image-codecs",
  "craft-jpeg",
@@ -6303,7 +6302,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-crypt"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "craft-pdf",
  "proptest",
@@ -6311,7 +6310,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-edit"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "hayro-syntax",
  "icu_segmenter",
@@ -6330,7 +6329,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-engine"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "chrono",
  "craft-cms",
@@ -6377,7 +6376,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-export"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "craft-docx",
  "craft-html",
@@ -6394,7 +6393,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-filters"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "craft-pdf",
  "proptest",
@@ -6403,7 +6402,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-fonts"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "craft-fonts-build",
  "craft-pdf",
@@ -6415,7 +6414,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-forms"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "hayro-syntax",
  "pdf2d-content",
@@ -6428,11 +6427,11 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-geom"
-version = "1.0.1"
+version = "1.0.2"
 
 [[package]]
 name = "pdf2d-js"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "boa_engine",
  "chrono",
@@ -6440,7 +6439,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-measure"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "pdf2d-annot",
  "pdf2d-content",
@@ -6453,14 +6452,14 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-model"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "pdf2d-cos",
 ]
 
 [[package]]
 name = "pdf2d-ocr"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "craft-image-codecs",
  "ocrs",
@@ -6475,7 +6474,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-ocr-worker"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "js-sys",
  "pdf2d-ocr",
@@ -6485,7 +6484,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-optimize"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "craft-image-codecs",
  "craft-jpeg",
@@ -6503,11 +6502,11 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-oracle"
-version = "1.0.1"
+version = "1.0.2"
 
 [[package]]
 name = "pdf2d-organize"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "hayro-syntax",
  "pdf2d-content",
@@ -6519,7 +6518,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-platform"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "async-channel",
  "futures-lite",
@@ -6530,7 +6529,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-prc-render"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "craft-prc",
  "flate2",
@@ -6539,7 +6538,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-preflight"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "craft-cms",
  "craft-xml",
@@ -6551,7 +6550,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-print"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "craft-cms",
  "craft-print",
@@ -6567,7 +6566,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-redact"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "aho-corasick",
  "craft-xml",
@@ -6591,7 +6590,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-render"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "bytemuck",
  "craft-pdf",
@@ -6616,7 +6615,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-sign"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "aes",
  "aws-lc-rs",
@@ -6656,11 +6655,11 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-testkit"
-version = "1.0.1"
+version = "1.0.2"
 
 [[package]]
 name = "pdf2d-ui-egui"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "arboard",
  "base64 0.23.1",
@@ -6719,7 +6718,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-web"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "craft",
  "craft-web-api",
@@ -6735,7 +6734,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-xfa"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "base64 0.23.1",
  "craft-image-codecs",
@@ -6749,7 +6748,7 @@ dependencies = [
 
 [[package]]
 name = "pdf2d-xfdf"
-version = "1.0.1"
+version = "1.0.2"
 dependencies = [
  "base64 0.23.1",
  "craft-csv",
