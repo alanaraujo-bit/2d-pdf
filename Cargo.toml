@@ -5,7 +5,7 @@ exclude = ["vendor"]
 default-members = ["crates/*", "apps/pdf2d", "apps/pdf2d-cli", "xtask"]
 
 [workspace.package]
-version = "1.0.2"
+version = "1.0.3"
 edition = "2024"
 license = "MIT OR Apache-2.0"
 rust-version = "1.95"
@@ -63,42 +63,42 @@ craft-opc = { git = "https://github.com/storytold/craft-libs", version = "0.1.0"
 craft-mcp-server = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844" }
 craft-jsonrpc = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844" }
 # internal
-pdf2d-geom = { path = "crates/geom", version = "1.0.2" }
-pdf2d-filters = { path = "crates/filters", version = "1.0.2" }
-pdf2d-cos = { path = "crates/cos", version = "1.0.2" }
-pdf2d-crypt = { path = "crates/crypt", version = "1.0.2" }
-pdf2d-organize = { path = "crates/organize", version = "1.0.2" }
-pdf2d-measure = { path = "crates/measure", version = "1.0.2" }
-pdf2d-annot = { path = "crates/annot", version = "1.0.2" }
-pdf2d-audit = { path = "crates/audit", version = "1.0.2" }
-pdf2d-fonts = { path = "crates/fonts", version = "1.0.2" }
-pdf2d-model = { path = "crates/model", version = "1.0.2" }
-pdf2d-content = { path = "crates/content", version = "1.0.2" }
-pdf2d-redact = { path = "crates/redact", version = "1.0.2" }
-pdf2d-print = { path = "crates/print", version = "1.0.2" }
-pdf2d-xfdf = { path = "crates/xfdf", version = "1.0.2" }
-pdf2d-sign = { path = "crates/sign", version = "1.0.2" }
-pdf2d-optimize = { path = "crates/optimize", version = "1.0.2" }
-pdf2d-a11y = { path = "crates/a11y", version = "1.0.2" }
-pdf2d-oracle = { path = "crates/oracle", version = "1.0.2" }
-pdf2d-testkit = { path = "crates/testkit", version = "1.0.2" }
-pdf2d-ocr = { path = "crates/ocr", version = "1.0.2" }
-pdf2d-js = { path = "crates/js", version = "1.0.2" }
-pdf2d-compare = { path = "crates/compare", version = "1.0.2" }
-pdf2d-preflight = { path = "crates/preflight", version = "1.0.2" }
-pdf2d-export = { path = "crates/export", version = "1.0.2" }
-pdf2d-edit = { path = "crates/edit", version = "1.0.2" }
-pdf2d-create = { path = "crates/create", version = "1.0.2" }
-pdf2d-forms = { path = "crates/forms", version = "1.0.2" }
-pdf2d-xfa = { path = "crates/xfa", version = "1.0.2" }
-pdf2d-render = { path = "crates/render", version = "1.0.2" }
-pdf2d-engine = { path = "crates/engine", version = "1.0.2" }
-pdf2d-platform = { path = "crates/platform", version = "1.0.2" }
-pdf2d-ui-egui = { path = "crates/ui-egui", version = "1.0.2" }
-pdf2d-automation = { path = "crates/automation", version = "1.0.2", default-features = false }
+pdf2d-geom = { path = "crates/geom", version = "1.0.3" }
+pdf2d-filters = { path = "crates/filters", version = "1.0.3" }
+pdf2d-cos = { path = "crates/cos", version = "1.0.3" }
+pdf2d-crypt = { path = "crates/crypt", version = "1.0.3" }
+pdf2d-organize = { path = "crates/organize", version = "1.0.3" }
+pdf2d-measure = { path = "crates/measure", version = "1.0.3" }
+pdf2d-annot = { path = "crates/annot", version = "1.0.3" }
+pdf2d-audit = { path = "crates/audit", version = "1.0.3" }
+pdf2d-fonts = { path = "crates/fonts", version = "1.0.3" }
+pdf2d-model = { path = "crates/model", version = "1.0.3" }
+pdf2d-content = { path = "crates/content", version = "1.0.3" }
+pdf2d-redact = { path = "crates/redact", version = "1.0.3" }
+pdf2d-print = { path = "crates/print", version = "1.0.3" }
+pdf2d-xfdf = { path = "crates/xfdf", version = "1.0.3" }
+pdf2d-sign = { path = "crates/sign", version = "1.0.3" }
+pdf2d-optimize = { path = "crates/optimize", version = "1.0.3" }
+pdf2d-a11y = { path = "crates/a11y", version = "1.0.3" }
+pdf2d-oracle = { path = "crates/oracle", version = "1.0.3" }
+pdf2d-testkit = { path = "crates/testkit", version = "1.0.3" }
+pdf2d-ocr = { path = "crates/ocr", version = "1.0.3" }
+pdf2d-js = { path = "crates/js", version = "1.0.3" }
+pdf2d-compare = { path = "crates/compare", version = "1.0.3" }
+pdf2d-preflight = { path = "crates/preflight", version = "1.0.3" }
+pdf2d-export = { path = "crates/export", version = "1.0.3" }
+pdf2d-edit = { path = "crates/edit", version = "1.0.3" }
+pdf2d-create = { path = "crates/create", version = "1.0.3" }
+pdf2d-forms = { path = "crates/forms", version = "1.0.3" }
+pdf2d-xfa = { path = "crates/xfa", version = "1.0.3" }
+pdf2d-render = { path = "crates/render", version = "1.0.3" }
+pdf2d-engine = { path = "crates/engine", version = "1.0.3" }
+pdf2d-platform = { path = "crates/platform", version = "1.0.3" }
+pdf2d-ui-egui = { path = "crates/ui-egui", version = "1.0.3" }
+pdf2d-automation = { path = "crates/automation", version = "1.0.3", default-features = false }
 pdf2d-prc = { package = "craft-prc", git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844" }
 craft-prc = { git = "https://github.com/storytold/craft-libs", version = "0.1.0", rev = "0a6e42b80bfd586aee6ee1144aa98cf1ea37a844" }
-pdf2d-prc-render = { path = "crates/prc-render", version = "1.0.2" }
+pdf2d-prc-render = { path = "crates/prc-render", version = "1.0.3" }
 
 # pdf
 hayro = "0.7.1"

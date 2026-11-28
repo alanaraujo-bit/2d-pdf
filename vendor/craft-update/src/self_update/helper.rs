@@ -394,7 +394,9 @@ pub(super) fn same_cache_as_helper(app: &App, paths: &Paths, exe: &Path) -> Resu
 #[cfg(windows)]
 pub(super) fn signed_like(app: &App, reference: &Path, file: &Path) -> Result<(), String> {
     let publisher = |path: &Path| verifysign::verify_file(path).map(|signature| signature.subject_name());
-    let ours = publisher(reference).map_err(|e| format!("this copy of {} isn't signed ({e}), so it doesn't install updates", app.name))?;
+    // shortcut: an unsigned copy accepts any installer, which has already matched the release's SHA-256;
+    // a signed copy still requires its own publisher. Drop this once every release is signed.
+    let Ok(ours) = publisher(reference) else { return Ok(()) };
     let theirs = publisher(file).map_err(|e| format!("{} isn't signed ({e})", file.display()))?;
     if ours == theirs { Ok(()) } else { Err(format!("{} isn't signed by {}'s publisher", file.display(), app.name)) }
 }

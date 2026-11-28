@@ -203,6 +203,6 @@ files alongside), wired in through `[patch."https://github.com/storytold/craft-l
 - `src/detect.rs`: a Windows Installer entry is the app's when its Publisher is `App::developer`
   ("2D Tecnologia"), not a fixed company name.
 - `src/msi_copy.rs`: the recorded install folder is read from `HKCU\Software\<developer>\<app>`.
-- `src/self_update/detect.rs`: unsigned Windows copies may update themselves; the downloaded
+- `src/self_update/detect.rs` and `src/self_update/helper.rs` (`signed_like`): unsigned Windows copies may update themselves; the downloaded
   installer must still match the SHA-256 in the release's `SHA256SUMS.txt`. Restore the signature
   check once releases are Authenticode-signed.
