@@ -171,7 +171,7 @@ fn drawer_groups() -> Vec<DrawerGroup<String>> {
             if let Some(first) = name.get_mut(..1) {
                 first.make_ascii_uppercase();
             }
-            DrawerGroup::new(name, tools)
+            DrawerGroup::new(crate::i18n::t(&name).to_string(), tools)
         })
         .collect()
 }

@@ -4569,3 +4569,1032 @@ document scrollbar width	Wide	Larga
 	Get help and support straight from 2D Tecnologia.	Receba ajuda e suporte direto da 2D Tecnologia.
 	The PDF reader and editor by 2D Tecnologia. Created by Alan Araujo.	O leitor e editor de PDF da 2D Tecnologia. Criado por Alan Araujo.
 	Support from 2D Tecnologia	Suporte da 2D Tecnologia
+	2D PDF's checks found no problems for {level}. This is not a validator result.	As verificações do 2D PDF não encontraram problemas para {level}. Este não é um resultado de validador.
+	2D PDF's checks now find no problems for {level}. This is not a validator result. Save to keep the changes.	As verificações do 2D PDF agora não encontram problemas para {level}. Este não é um resultado de validador. Salve para manter as alterações.
+	A form field has text that can't be kept yet.	Um campo de formulário tem um texto que ainda não pode ser mantido.
+	A script edited here can be at most 256 KiB long; that change wasn't made.	Um script editado aqui pode ter no máximo 256 KiB; essa alteração não foi feita.
+	Accept or reject the OCR review of the other document before running OCR here	Aceite ou rejeite a revisão de OCR do outro documento antes de executar o OCR aqui
+	Accessibility results	Resultados de acessibilidade
+	Action	Ação
+	Action name	Nome da ação
+	Add tab to group	Adicionar guia ao grupo
+	Add tab to new group	Adicionar guia a um novo grupo
+	Added text frame	Quadro de texto adicionado
+	Answer	Resposta
+	Are you Sure you want to delete these {n} pages?	Tem certeza de que deseja excluir estas {n} páginas?
+	Are you Sure you want to delete this page?	Tem certeza de que deseja excluir esta página?
+	At most (MB)	No máximo (MB)
+	Bookmark	Marcador
+	Bottom margin	Margem inferior
+	By name at time, date	Por nome em hora, data
+	Calculation	Cálculo
+	Calculation order links	Links da ordem de cálculo
+	Camera image	Imagem da câmera
+	Cancel re-read	Cancelar releitura
+	Card size	Tamanho do cartão
+	Certificate chain	Cadeia de certificados
+	Certificate details	Detalhes do certificado
+	Check for updates when 2D PDF starts	Verificar atualizações ao iniciar o 2D PDF
+	Checking Options ({on} of {all} in all categories)	Opções de verificação ({on} de {all} em todas as categorias)
+	Choices	Opções
+	Choose a photo	Escolha uma foto
+	Cleaning up scans	Limpando digitalizações
+	Close group	Fechar grupo
+	Code set	Conjunto de códigos
+	Columns and rows must each be 1 to 99.	Colunas e linhas devem estar entre 1 e 99.
+	Comb characters:	Caracteres em pente:
+	Comment under the pointer	Comentário sob o ponteiro
+	Comments of this kind have no tool to set defaults for	Comentários deste tipo não têm uma ferramenta para definir padrões
+	Corrected text	Texto corrigido
+	Create PDF from Images	Criar PDF a partir de imagens
+	Creep:	Deslocamento:
+	Custom calculation script:	Script de cálculo personalizado:
+	Custom properties	Propriedades personalizadas
+	Custom stamp	Carimbo personalizado
+	Custom stamps	Carimbos personalizados
+	Custom text	Texto personalizado
+	Custom zoom (%)	Zoom personalizado (%)
+	DPI	DPI
+	Delete page?	Excluir página?
+	Detecting paper…	Detectando papel…
+	Differences	Diferenças
+	Digital IDs	IDs digitais
+	Document view	Exibição do documento
+	Downloaded measurements.	Medidas baixadas.
+	Drop to add the files	Solte para adicionar os arquivos
+	Drop to open the files	Solte para abrir os arquivos
+	Duplicate tab	Duplicar guia
+	Edit attachment description	Editar descrição do anexo
+	Edit description	Editar descrição
+	Edit toolbar	Editar barra de ferramentas
+	Enter valid page numbers	Insira números de página válidos
+	Esc leaves full screen	Esc sai da tela cheia
+	Exporting	Exportando
+	Figure	Figura
+	Files you open in 2D PDF appear here	Os arquivos abertos no 2D PDF aparecem aqui
+	Form mode	Modo de formulário
+	From page	Da página
+	Full screen fills the screen with one page at a time	A tela cheia preenche a tela com uma página por vez
+	Group name	Nome do grupo
+	Header and footer text	Texto do cabeçalho e rodapé
+	Held for a capture	Retido para uma captura
+	Highlight Style	Estilo de realce
+	Horizontal offset from centre	Deslocamento horizontal a partir do centro
+	Inherit Zoom	Herdar zoom
+	Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}.	Sua identificação {standard} não pôde ser mantida, então o arquivo não declara mais conformidade com {standard}.
+	Its {standard} identification was written back on its own.	Sua identificação {standard} foi regravada por conta própria.
+	Left margin	Margem esquerda
+	Limit characters:	Limitar caracteres:
+	Line Style	Estilo da linha
+	Line Thickness	Espessura da linha
+	Line ending {n}	Terminação de linha {n}
+	Link Type	Tipo de link
+	Marked content	Conteúdo marcado
+	Modes	Modos
+	Move to another group	Mover para outro grupo
+	My stamps	Meus carimbos
+	New group	Novo grupo
+	New tab in group	Nova guia no grupo
+	No free file name for {name}	Nenhum nome de arquivo livre para {name}
+	OCR options	Opções de OCR
+	Only web (http, https) and email addresses open, and 2D PDF asks first, as for other links.	Somente endereços web (http, https) e de email são abertos, e o 2D PDF pergunta antes, como nos outros links.
+	Open web and email addresses written in the page text	Abrir endereços web e de email escritos no texto da página
+	Operation:	Operação:
+	Optimizing	Otimizando
+	Optimizing… reading page {d} of {t}	Otimizando… lendo a página {d} de {t}
+	Optimizing… reading the pages	Otimizando… lendo as páginas
+	Original: {n} pages. Replacement: pages {a} to {b} of {m}.	Original: {n} páginas. Substituição: páginas {a} a {b} de {m}.
+	Overlay text source	Origem do texto sobreposto
+	PDF/A and PDF/UA	PDF/A e PDF/UA
+	PDF/A problems	Problemas de PDF/A
+	Page Setup…	Configurar página…
+	Page actions	Ações da página
+	Page content	Conteúdo da página
+	Page length	Comprimento da página
+	Page number format	Formato do número de página
+	Page setup dialog is not available on this system.	A caixa de diálogo Configurar página não está disponível neste sistema.
+	Page {page}: {reading} {label}	Página {page}: {reading} {label}
+	Page {page}: {reason}	Página {page}: {reason}
+	Pages to read	Páginas a ler
+	Picked picture	Imagem escolhida
+	Picture	Imagem
+	Pictures	Imagens
+	Pin tab	Fixar guia
+	Re-reading the page…	Relendo a página…
+	Re-reading the region…	Relendo a região…
+	Reading the drawing for snapping…	Lendo o desenho para o ajuste…
+	Real distance	Distância real
+	Recognizing text	Reconhecendo texto
+	Redacted area	Área ocultada
+	Remove from group	Remover do grupo
+	Replace it	Substituir
+	Right margin	Margem direita
+	Rules	Regras
+	Save changes to “{name}” before quitting?	Salvar as alterações em “{name}” antes de sair?
+	Saved measurements: {n}	Medidas salvas: {n}
+	Saved signatures	Assinaturas salvas
+	Search for	Pesquisar
+	Selected link	Link selecionado
+	Selected object	Objeto selecionado
+	Selected objects	Objetos selecionados
+	Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…	Seleciona o tamanho e a orientação do papel no driver da impressora. Para bandeja de papel, qualidade de impressão ou outros padrões do driver, use Propriedades…
+	Show tab numbers	Mostrar números das guias
+	Signature actions	Ações da assinatura
+	Signature photo	Foto da assinatura
+	Signature preview	Visualização da assinatura
+	Snapshot area	Área do instantâneo
+	Special:	Especial:
+	Split by	Dividir por
+	Split view documents	Documentos em modo de exibição dividido
+	Step to add	Etapa a adicionar
+	Strategy	Estratégia
+	Supported files	Arquivos compatíveis
+	Switch to List view to change the pages it takes	Alterne para o modo de exibição Lista para alterar as páginas que ele usa
+	Tab group	Grupo de guias
+	Table cells	Células da tabela
+	Tag properties	Propriedades da tag
+	Text box actions	Ações da caixa de texto
+	The browser's print dialog decides copies, two-sided printing and colour.	A caixa de diálogo de impressão do navegador define cópias, impressão frente e verso e cor.
+	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	O deslocamento move demais as páginas da folha mais interna para essa quantidade de páginas. Reduza o Deslocamento.
+	The date language can't be used.	O idioma da data não pode ser usado.
+	The date pattern can't be used.	O padrão da data não pode ser usado.
+	The document changed. Reopen Document Properties to edit the current version.	O documento foi alterado. Abra novamente Propriedades do documento para editar a versão atual.
+	The document refused these properties. Correct them and try again.	O documento recusou estas propriedades. Corrija-as e tente novamente.
+	The document's XMP metadata held the redacted text and was removed.	Os metadados XMP do documento continham o texto ocultado e foram removidos.
+	The field table could not be added.	Não foi possível adicionar a tabela de campos.
+	The page can't be previewed	Não é possível visualizar a página
+	The photo could not be read.	Não foi possível ler a foto.
+	The printer's paper sizes are still being read	Os tamanhos de papel da impressora ainda estão sendo lidos
+	The re-read was cancelled; the words are unchanged	A releitura foi cancelada; as palavras não foram alteradas
+	There is no document to print.	Não há documento para imprimir.
+	This document lists no layers to show.	Este documento não lista camadas para mostrar.
+	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.	Este script é longo demais para editar aqui ({kib} KiB); o início dele é mostrado. Ele é mantido como está.
+	To page	Até a página
+	Toolbar	Barra de ferramentas
+	Top margin	Margem superior
+	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.	Desative para que apenas Ctrl+L (⌘L no macOS) saia da tela cheia, como em um quiosque.
+	Turn off to keep the page display, such as continuous scrolling, in full screen.	Desative para manter a exibição da página, como a rolagem contínua, na tela cheia.
+	Unpin tab	Desafixar guia
+	Unsupported measurements: {n}	Medidas sem suporte: {n}
+	Validation	Validação
+	Vertical offset from centre	Deslocamento vertical a partir do centro
+	Working	Trabalhando
+	pt	pt
+	the file has no content	o arquivo não tem conteúdo
+	the new document could not be opened	não foi possível abrir o novo documento
+	to (of {n})	até (de {n})
+	{list} and {last}	{list} e {last}
+	{name} (pinned)	{name} (fixada)
+	{name}: Click to collapse, right-click to edit	{name}: Clique para recolher, clique com o botão direito para editar
+	{name}: Click to expand	{name}: Clique para expandir
+	 › 	 › 
+	(cycles)	(ciclos)
+	(modified)	(modificado)
+	0 picks a free port; AI apps find it by themselves	0 escolhe uma porta livre; os aplicativos de IA a encontram sozinhos
+	1 : 1 (Square)	1 : 1 (Quadrado)
+	1-3, 5	1-3, 5
+	16 : 9	16 : 9
+	2 : 3 (4 : 6)	2 : 3 (4 : 6)
+	4 : 5 (8 : 10)	4 : 5 (8 : 10)
+	5 : 7	5 : 7
+	A built-in workspace has this name.	Um espaço de trabalho interno tem este nome.
+	A preset with this name already exists.	Já existe uma predefinição com este nome.
+	A saved workspace has this name. OK replaces it.	Um espaço de trabalho salvo tem este nome. OK o substitui.
+	A set with this name exists	Já existe um conjunto com este nome
+	AHD	AHD
+	AI apps such as Claude can open, edit and save documents in this window while ArtCraft Launcher › Settings › AI agents › Let AI agents use Craft apps is on. Only programs on this computer can connect.	Aplicativos de IA como o Claude podem abrir, editar e salvar documentos nesta janela enquanto 2D Tecnologia › Configurações › Agentes de IA › Permitir que agentes de IA usem aplicativos da 2D Tecnologia estiver ativado. Somente programas deste computador podem se conectar.
+	Accept and Go to Conflict	Aceitar e ir para o conflito
+	Adaptive Wide Angle	Grande-angular adaptável
+	Add Annotation	Adicionar anotação
+	Add Constraint…	Adicionar restrição…
+	Add a connected shape	Adicionar uma forma conectada
+	Add above	Adicionar acima
+	Add below	Adicionar abaixo
+	Add beside	Adicionar ao lado
+	Add left	Adicionar à esquerda
+	Add right	Adicionar à direita
+	Add vector mask	Adicionar máscara vetorial
+	Adjust for Zoom	Ajustar ao zoom
+	Agents can't connect: Allow Agent Control is off in the preferences file.	Os agentes não podem se conectar: Permitir controle por agentes está desativado no arquivo de preferências.
+	Align and distribute	Alinhar e distribuir
+	Align dashes	Alinhar traços
+	Align dashes to corners and path ends	Alinhar traços aos cantos e às extremidades do demarcador
+	Aligned	Alinhado
+	All Commands	Todos os comandos
+	All Tools	Todas as ferramentas
+	All printer's marks	Todas as marcas da impressora
+	Allow Agent Control	Permitir controle por agentes
+	Alt Tag	Tag Alt
+	Alt-click a plane to set the clone source	Clique com Alt em um plano para definir a origem da clonagem
+	Always Show Overlay	Sempre mostrar sobreposição
+	An output intent needs a profile or a condition identifier: the output condition and registry are left out	Uma intenção de saída precisa de um perfil ou de um identificador de condição: a condição de saída e o registro foram omitidos
+	Annotation tools	Ferramentas de anotação
+	Appearance (Layer Style)	Aparência (estilo de camada)
+	Appearance of {row}	Aparência de {row}
+	Append	Anexar
+	Applies at next launch.	Aplica-se na próxima inicialização.
+	Apply next selected layer comp	Aplicar a próxima composição de camadas selecionada
+	Apply previous selected layer comp	Aplicar a composição de camadas anterior selecionada
+	Apply the mask to the layer before removing it?	Aplicar a máscara à camada antes de removê-la?
+	Apply to All	Aplicar a todos
+	Apply {row}	Aplicar {row}
+	Approximated	Aproximado
+	Aquas	Águas
+	Arrowheads	Pontas de seta
+	Artboard Background Color	Cor de fundo da prancheta
+	Artboard commands	Comandos da prancheta
+	Assign to Selected	Atribuir aos selecionados
+	Auto Adjust Opacity	Ajustar opacidade automaticamente
+	Auto Center Preview	Centralizar visualização automaticamente
+	Auto Erase	Apagar automaticamente
+	Auto Show Overlay	Mostrar sobreposição automaticamente
+	Auto-Collapse Iconic Panels	Recolher automaticamente painéis de ícones
+	Background (default)	Plano de fundo (padrão)
+	Background (default):	Plano de fundo (padrão):
+	Background Type	Tipo de plano de fundo
+	Based on:	Com base em:
+	Before	Antes
+	Begin recording	Iniciar gravação
+	Behind	Atrás
+	Bevel	Bisel
+	Bilinear	Bilinear
+	Bleeds	Sangrias
+	Blend	Mesclar
+	Blending	Mesclagem
+	Blues	Azuis
+	Blur pins	Alfinetes de desfoque
+	Bottom handle	Alça inferior
+	Bottom left corner	Canto inferior esquerdo
+	Bottom left handle	Alça inferior esquerda
+	Bottom right corner	Canto inferior direito
+	Bottom right handle	Alça inferior direita
+	Brush	Pincel
+	Brush Name	Nome do pincel
+	Brush Preset Options	Opções de predefinição de pincel
+	Brush Preset picker	Seletor de predefinições de pincel
+	Brush Reconstruct Options	Opções do pincel de reconstrução
+	Brush Settings…	Configurações do pincel…
+	Brush Stroke	Traçado de pincel
+	Brush Tip	Ponta do pincel
+	Brush Tool Options	Opções da ferramenta Pincel
+	Brush settings sections	Seções de configurações do pincel
+	Build-up	Acúmulo
+	Built-in sets cannot be changed	Conjuntos internos não podem ser alterados
+	Butt / Flat	Reta / plana
+	Button Mode	Modo de botão
+	By	Por
+	CMYK profile in effect	Perfil CMYK em vigor
+	CPU Rendering	Renderização por CPU
+	Cache Level:	Nível de cache:
+	Cached data	Dados em cache
+	Calibration	Calibração
+	Cancel Import	Cancelar importação
+	Cancel current crop operation	Cancelar a operação de corte atual
+	Caps	Extremidades
+	Caps Lock	Caps Lock
+	Capture	Capturar
+	Capture the visibility, position and style of every layer with + below, then switch between versions.	Capture a visibilidade, a posição e o estilo de cada camada com + abaixo e depois alterne entre as versões.
+	Catch-up on Stroke End	Recuperar no fim do traçado
+	Categories:	Categorias:
+	Changed	Alterado
+	Channel:	Canal:
+	Choose a command…	Escolha um comando…
+	Choose a workspace	Escolha um espaço de trabalho
+	Clean Brush	Limpar pincel
+	Clean the brush after each stroke	Limpar o pincel após cada traçado
+	Clear All Actions	Limpar todas as ações
+	Clear Selection	Limpar seleção
+	Clear all actions?	Limpar todas as ações?
+	Click a key to see its shortcuts	Clique em uma tecla para ver seus atalhos
+	Click the image to add a pin; drag a pin to move it, or its ring to change its blur. Delete removes the selected pin.	Clique na imagem para adicionar um alfinete; arraste um alfinete para movê-lo ou o anel dele para alterar o desfoque. Delete remove o alfinete selecionado.
+	Click to refresh histogram with uncached data	Clique para atualizar o histograma com dados não armazenados em cache
+	Clipped to the layer below	Com máscara de corte na camada abaixo
+	Clipping	Máscara de corte
+	Clone Stamp	Carimbo
+	Close panel window	Fechar janela do painel
+	Collapse (Alt-click: all groups)	Recolher (clique com Alt: todos os grupos)
+	Collapse column to icons	Recolher coluna em ícones
+	Collapse to Icons	Recolher em ícones
+	Collapse {row}	Recolher {row}
+	Color Adaptation	Adaptação de cor
+	Color Aware	Reconhecimento de cor
+	Color Detail	Detalhe da cor
+	Color Grading	Gradação de cores
+	Color Mixer	Misturador de cores
+	Color Noise Reduction	Redução de ruído de cor
+	Color Priority	Prioridade de cor
+	Color bars	Barras de cores
+	Color conversion	Conversão de cores
+	Color images	Imagens coloridas
+	Color samplers	Amostradores de cor
+	Commands	Comandos
+	Commenting, filling in form fields and signing	Comentários, preenchimento de campos de formulário e assinatura
+	Commit current crop operation	Confirmar a operação de corte atual
+	Compress text and line art	Compactar texto e arte de linha
+	Concavity	Concavidade
+	Condition identifier	Identificador de condição
+	Confirm	Confirmar
+	Conflicts	Conflitos
+	Connector	Conector
+	Connector type	Tipo de conector
+	Constraint lines	Linhas de restrição
+	Content-Aware Fill	Preenchimento sensível ao conteúdo
+	Content-aware fill	Preenchimento sensível ao conteúdo
+	Context:	Contexto:
+	Contract	Contrair
+	Control	Controle
+	Control Port	Porta de controle
+	Control:	Controle:
+	Convert text to outlines	Converter texto em contornos
+	Convert to destination	Converter no destino
+	Convert to destination (preserve numbers)	Converter no destino (preservar números)
+	Copy Report	Copiar relatório
+	Corner radius	Raio do canto
+	Count:	Contagem:
+	Create Ellipse	Criar elipse
+	Create New Document from Current State	Criar novo documento a partir do estado atual
+	Create New Snapshot	Criar novo instantâneo
+	Create PDF layers from layers and sublayers	Criar camadas PDF a partir de camadas e subcamadas
+	Create Polygon	Criar polígono
+	Create Rectangle	Criar retângulo
+	Create Rounded Rectangle	Criar retângulo arredondado
+	Create Star	Criar estrela
+	Create Triangle	Criar triângulo
+	Create new action	Criar nova ação
+	Create new brush from these settings	Criar novo pincel com estas configurações
+	Create new layer comp	Criar nova composição de camadas
+	Create new path	Criar novo demarcador
+	Create new set	Criar novo conjunto
+	Created	Criado
+	Crop Factor	Fator de corte
+	Crop Shield color	Cor da proteção de corte
+	Crop To…	Cortar para…
+	Crop corner, bottom left	Canto de corte, inferior esquerdo
+	Crop corner, bottom right	Canto de corte, inferior direito
+	Crop corner, top left	Canto de corte, superior esquerdo
+	Crop corner, top right	Canto de corte, superior direito
+	Crop edge, bottom	Borda de corte, inferior
+	Crop edge, left	Borda de corte, esquerda
+	Crop edge, right	Borda de corte, direita
+	Crop edge, top	Borda de corte, superior
+	Crop frame	Moldura de corte
+	Crop ratio	Proporção de corte
+	Current Layer	Camada atual
+	Current Tool	Ferramenta atual
+	Current brush load	Carga atual do pincel
+	Current shortcuts	Atalhos atuais
+	Current shortcuts:	Atalhos atuais:
+	Currently assigned to:	Atribuído atualmente a:
+	Curved	Curvo
+	Custom Shape	Forma personalizada
+	Cycle Orientation	Alternar orientação
+	Cycle Overlay	Alternar sobreposição
+	Damaged file	Arquivo danificado
+	Darks	Escuros
+	Dash	Traço
+	Dash / gap lengths in document units	Comprimentos de traço / espaço em unidades do documento
+	Dash / gap lengths × stroke width	Comprimentos de traço / espaço × largura do traçado
+	Dash offset	Deslocamento do traço
+	Dashed line	Linha tracejada
+	Day	Dia
+	Decontaminate Colors	Descontaminar cores
+	Dehaze	Remover névoa
+	Delete Annotations	Excluir anotações
+	Delete Brush…	Excluir pincel…
+	Delete Crop Preset…	Excluir predefinição de corte…
+	Delete Cropped Pixels	Excluir pixels cortados
+	Delete Current State	Excluir estado atual
+	Delete Path	Excluir demarcador
+	Delete Vector Mask	Excluir máscara vetorial
+	Delete current path	Excluir demarcador atual
+	Delete effect layer	Excluir camada de efeito
+	Delete layer comp	Excluir composição de camadas
+	Delete mask	Excluir máscara
+	Delete stop	Excluir parada
+	Delete the vector mask?	Excluir a máscara vetorial?
+	Delete vector mask	Excluir máscara vetorial
+	Demosaic	Demosaico
+	Density	Densidade
+	Density:	Densidade:
+	Detail	Detalhe
+	Detail pane size	Tamanho do painel de detalhes
+	Differences from the preset	Diferenças em relação à predefinição
+	Displays pop-up help for the fill methods	Exibe ajuda pop-up para os métodos de preenchimento
+	Distribute Heights	Distribuir alturas
+	Distribute Widths	Distribuir larguras
+	Divide By	Dividir por
+	Divide Horizontally Into	Dividir horizontalmente em
+	Divide Slice	Dividir fatia
+	Divide Vertically Into	Dividir verticalmente em
+	Dock	Encaixar
+	Document Dimensions	Dimensões do documento
+	Document Profile	Perfil do documento
+	Document Sizes	Tamanhos do documento
+	Document Tabs	Guias de documentos
+	Document open password	Senha de abertura do documento
+	Document preview	Visualização do documento
+	Document profile	Perfil do documento
+	Don't include profiles	Não incluir perfis
+	Downsampling	Redução de resolução
+	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click a constraint to change or delete it.	Arraste na imagem para adicionar uma restrição; Shift para horizontal/vertical; clique com o botão direito em uma restrição para alterá-la ou excluí-la.
+	Drag the handles on the outline to resize and turn it, the square to round its corners, and the dots inside to set where the blur starts.	Arraste as alças do contorno para redimensioná-lo e girá-lo, o quadrado para arredondar os cantos e os pontos internos para definir onde o desfoque começa.
+	Drag the handles on the outline to resize and turn it; the ring sets the blur angle.	Arraste as alças do contorno para redimensioná-lo e girá-lo; o anel define o ângulo do desfoque.
+	Drag the pin to move the band, or its ring to change its blur. Drag the solid lines to widen the sharp band, the dashed lines to set the transition, and the dots to turn it.	Arraste o alfinete para mover a faixa ou o anel dele para alterar o desfoque. Arraste as linhas sólidas para alargar a faixa nítida, as linhas tracejadas para definir a transição e os pontos para girá-la.
+	Drag tools to or from the toolbar.	Arraste ferramentas para a barra de ferramentas ou para fora dela.
+	Draw connector	Desenhar conector
+	Draw shape	Desenhar forma
+	Draw with the Pen tool (P) or make a work path from a selection.	Desenhe com a ferramenta Caneta (P) ou crie um demarcador de trabalho a partir de uma seleção.
+	Drawn	Desenhado
+	Draws background color over foreground colors	Pinta a cor de fundo sobre as cores de primeiro plano
+	Duplicate Path…	Duplicar demarcador…
+	Edge Detection	Detecção de bordas
+	Edit Planes	Editar planos
+	Edited	Editado
+	Effect Layers	Camadas de efeito
+	Efficiency	Eficiência
+	Elbow	Cotovelo
+	Embed page thumbnails	Incorporar miniaturas de página
+	Empty	Vazio
+	Enable Crop Shield	Ativar proteção de corte
+	Enable copying of text, images and other content	Permitir cópia de texto, imagens e outro conteúdo
+	Enable plaintext metadata	Ativar metadados em texto simples
+	Enable text access for screen readers	Ativar acesso ao texto para leitores de tela
+	End point	Ponto final
+	End, free	Extremidade, livre
+	Entire Image	Imagem inteira
+	Erase Ink	Apagar tinta
+	Erase to History	Apagar para o histórico
+	Escape	Escape
+	Exact dash and gap lengths	Comprimentos exatos de traço e espaço
+	Excluded Area	Área excluída
+	Expand (Alt-click: all groups)	Expandir (clique com Alt: todos os grupos)
+	Expand Panels	Expandir painéis
+	Expand column	Expandir coluna
+	Expand {row}	Expandir {row}
+	Fade steps	Etapas de esmaecimento
+	File changed	Arquivo alterado
+	Files of a PDF standard can't be password-protected.	Arquivos de um padrão PDF não podem ser protegidos por senha.
+	Files of this standard tag their colours with ICC profiles.	Arquivos deste padrão marcam suas cores com perfis ICC.
+	Files you open show here.	Os arquivos que você abrir aparecem aqui.
+	Fill Path…	Preencher demarcador…
+	Fill Screen	Preencher tela
+	Fill Settings	Configurações de preenchimento
+	Fill area	Área de preenchimento
+	Fill color	Cor de preenchimento
+	Fill options	Opções de preenchimento
+	Fill path with foreground color	Preencher demarcador com a cor de primeiro plano
+	Fill the expanded area with your background color or transparent pixels	Preencher a área expandida com a cor de fundo ou com pixels transparentes
+	Filling in form fields and signing	Preenchimento de campos de formulário e assinatura
+	Filter Gallery	Galeria de filtros
+	Filter fields	Filtrar campos
+	Filter:	Filtro:
+	Fisheye	Olho de peixe
+	Fit Screen	Ajustar à tela
+	Fixed Keys	Teclas fixas
+	Fixed Ratio	Proporção fixa
+	Fixed Size	Tamanho fixo
+	Fixed Size H	Tamanho fixo A
+	Fixed Size W	Tamanho fixo L
+	Flattener preset	Predefinição do nivelador
+	Flow	Fluxo
+	Focal Length	Distância focal
+	Folder agents can open from	Pasta de onde os agentes podem abrir
+	Folder agents can save to	Pasta em que os agentes podem salvar
+	Folder unavailable	Pasta indisponível
+	Fonts are embedded as subsets of the characters used: a subset threshold below 100% is not applied	As fontes são incorporadas como subconjuntos dos caracteres usados: um limite de subconjunto abaixo de 100% não é aplicado
+	Foreground	Primeiro plano
+	From Center	A partir do centro
+	Front Image	Imagem frontal
+	Fuchsia	Fúcsia
+	Full Spherical	Esférico completo
+	Gap	Espaço
+	Global Refinements	Refinamentos globais
+	Go to Conflict	Ir para o conflito
+	Golden Ratio	Proporção áurea
+	Golden Spiral	Espiral áurea
+	Grain Roughness	Rugosidade do grão
+	Grain Size	Tamanho do grão
+	Grayscale images	Imagens em tons de cinza
+	Greens	Verdes
+	Grid Size	Tamanho da grade
+	Grid View	Exibição em grade
+	H:	A:
+	HTML Text	Texto HTML
+	Hardness	Dureza
+	Hardness:	Dureza:
+	Height (points)	Altura (pontos)
+	Hex color	Cor hexadecimal
+	Hide Auto Slices	Ocultar fatias automáticas
+	Hide bar	Ocultar barra
+	High Quality Preview	Visualização de alta qualidade
+	High Quality Print	Impressão de alta qualidade
+	Highlight Clipping Warning (O)	Aviso de corte de realces (O)
+	Highlight Priority	Prioridade de realces
+	Highlight Split	Divisão de realces
+	History Brush Source	Origem do pincel de histórico
+	Horizontal guide	Guia horizontal
+	Horizontal ruler	Régua horizontal
+	Horizontal scroll bar	Barra de rolagem horizontal
+	Import Brushes…	Importar pincéis…
+	Import as New Set	Importar como novo conjunto
+	Imported	Importado
+	In Front	Na frente
+	In handle	Alça de entrada
+	In toolbar	Na barra de ferramentas
+	Include all profiles	Incluir todos os perfis
+	Include destination profile	Incluir perfil de destino
+	Include in playback	Incluir na reprodução
+	Include in playback: {row}	Incluir na reprodução: {row}
+	Include non-printing layers	Incluir camadas não imprimíveis
+	Include tagged source profiles	Incluir perfis de origem marcados
+	Indicates	Indica
+	Indigo	Índigo
+	Input	Entrada
+	Inserting, deleting and rotating pages	Inserção, exclusão e rotação de páginas
+	Insert…	Inserir…
+	Invert All	Inverter tudo
+	Keep Both	Manter ambos
+	Keyboard	Teclado
+	Keyboard Shortcuts (JSON)	Atalhos de teclado (JSON)
+	Keyboard: US	Teclado: EUA
+	Keyboard: US (macOS)	Teclado: EUA (macOS)
+	L1	L1
+	L2	L2
+	Larger Thumbnails	Miniaturas maiores
+	Last Document State	Último estado do documento
+	Layer Comp	Composição de camadas
+	Layer Count	Contagem de camadas
+	Layer Mask	Máscara de camada
+	Left handle	Alça esquerda
+	Level:	Nível:
+	Lights	Claros
+	Link radii	Vincular raios
+	Link with Layer	Vincular à camada
+	Liquify	Dissolver
+	Load	Carregar
+	Load Brush	Carregar pincel
+	Load Settings	Carregar configurações
+	Load Settings…	Carregar configurações…
+	Load Solid Colors Only	Carregar somente cores sólidas
+	Load path as a selection	Carregar demarcador como seleção
+	Load the brush after each stroke	Carregar o pincel após cada traçado
+	Lock {row}	Bloquear {row}
+	Lock: keep these settings when picking another preset	Bloquear: manter estas configurações ao escolher outra predefinição
+	Looking for files…	Procurando arquivos…
+	Low Resolution	Baixa resolução
+	Low resolution (150 ppi)	Baixa resolução (150 ppi)
+	Luminance Detail	Detalhe da luminância
+	MHC	MHC
+	Magentas	Magentas
+	Make Landscape	Tornar paisagem
+	Make Portrait	Tornar retrato
+	Make Selection…	Fazer seleção…
+	Make work path from selection	Criar demarcador de trabalho a partir da seleção
+	Manage presets	Gerenciar predefinições
+	Managed by the launch options (--control).	Gerenciado pelas opções de inicialização (--control).
+	Mark as trapped	Marcar como com trapping
+	Marks and Bleeds	Marcas e sangrias
+	Mask All	Mascarar tudo
+	Mask Options	Opções de máscara
+	Masked Areas	Áreas mascaradas
+	Masking	Mascaramento
+	Match Canvas	Corresponder à tela de pintura
+	Matched without change	Correspondido sem alteração
+	Mean:	Média:
+	Measurement Scale	Escala de medida
+	Median:	Mediana:
+	Medium Resolution	Resolução média
+	Menu bar	Barra de menus
+	Menus	Menus
+	Mesh Size	Tamanho da malha
+	Message Text	Texto da mensagem
+	Midtone Split	Divisão de meios-tons
+	Mirror type	Tipo de espelhamento
+	Miter	Esquadria
+	Miter limit	Limite de esquadria
+	Mix	Mistura
+	Modifier on	Modificador ativado
+	Monochrome images	Imagens monocromáticas
+	Month	Mês
+	More ({row})	Mais ({row})
+	More actions	Mais ações
+	More tabs	Mais guias
+	Move Annotations	Mover anotações
+	Move Artboard	Mover prancheta
+	Move Panel To	Mover painel para
+	Move Paste	Colar e mover
+	Move Slice	Mover fatia
+	Move bar	Mover barra
+	Move effect layer down	Mover camada de efeito para baixo
+	Move effect layer up	Mover camada de efeito para cima
+	Move panel window	Mover janela do painel
+	Move to	Mover para
+	Never Show Overlay	Nunca mostrar sobreposição
+	New Annotation	Nova anotação
+	New Artboard	Nova prancheta
+	New Brush Preset	Nova predefinição de pincel
+	New Brush Preset…	Nova predefinição de pincel…
+	New Crop Preset…	Nova predefinição de corte…
+	New Document with Layer Mask	Novo documento com máscara de camada
+	New Layer with Layer Mask	Nova camada com máscara de camada
+	New PDF Preset	Nova predefinição de PDF
+	New Plane	Novo plano
+	New Set…	Novo conjunto…
+	New Slice	Nova fatia
+	New effect layer	Nova camada de efeito
+	New shortcut:	Novo atalho:
+	No Image	Nenhuma imagem
+	No brush preset is selected	Nenhuma predefinição de pincel selecionada
+	No conversion	Sem conversão
+	No downsampling	Sem redução de resolução
+	No errors	Nenhum erro
+	No events.	Nenhum evento.
+	No fields match	Nenhum campo corresponde
+	No files	Nenhum arquivo
+	No findings	Nenhuma ocorrência
+	No history	Nenhum histórico
+	No icons match your search.	Nenhum ícone corresponde à sua pesquisa.
+	No matching settings	Nenhuma configuração correspondente
+	No metadata found	Nenhum metadado encontrado
+	No patterns	Nenhum padrão
+	No pin selected	Nenhum alfinete selecionado
+	No presets	Nenhuma predefinição
+	No presets match	Nenhuma predefinição corresponde
+	No presets of this type.	Nenhuma predefinição deste tipo.
+	No properties	Nenhuma propriedade
+	Noise Reduction	Redução de ruído
+	None.	Nenhum.
+	Not assigned	Não atribuído
+	Not changed	Não alterado
+	Not matched	Sem correspondência
+	Not used by any command	Não usado por nenhum comando
+	Nothing uses this key	Nada usa esta tecla
+	Object Aware	Com reconhecimento de objeto
+	Object Aware needs a segmentation model, which isn't available yet	O reconhecimento de objeto precisa de um modelo de segmentação, que ainda não está disponível
+	Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents.	Desativado: ative os agentes de IA em 2D Tecnologia › Configurações › Agentes de IA.
+	Offset X	Deslocamento X
+	Offset Y	Deslocamento Y
+	Offset bottom	Deslocamento inferior
+	Offset left	Deslocamento à esquerda
+	Offset right	Deslocamento à direita
+	Offset top	Deslocamento superior
+	Open Annotation	Abrir anotação
+	Open Anyway	Abrir mesmo assim
+	Open password	Senha de abertura
+	Open path	Demarcador aberto
+	Open path. Enter or Escape ends it; Direct Selection moves its anchors with the arrow keys.	Demarcador aberto. Enter ou Esc o encerra; a Seleção direta move suas âncoras com as teclas de seta.
+	Open paths use centered strokes	Demarcadores abertos usam traçados centralizados
+	Optimize for fast web view	Otimizar para visualização rápida na Web
+	Option	Option
+	Oranges	Laranjas
+	Original Ratio	Proporção original
+	Other…	Outro…
+	Out handle	Alça de saída
+	Outline edges	Contornar bordas
+	Output Intent	Tentativa de saída
+	Output Settings	Configurações de saída
+	Output To	Saída para
+	Output condition	Condição de saída
+	Output intent profile	Perfil da tentativa de saída
+	Overprint	Superimposição
+	Overprint and Transparency Flattener	Superimposição e nivelador de transparência
+	PDF 1.3 files have no transparency: the preset flattens it.	Arquivos PDF 1.3 não têm transparência: a predefinição a nivela.
+	PDF layers need PDF 1.5 or later: every layer is plain page content	Camadas de PDF exigem PDF 1.5 ou posterior: todas as camadas viram conteúdo comum da página
+	PDF/A files carry their own output intent.	Arquivos PDF/A têm sua própria tentativa de saída.
+	PDF/A files carry their own output intent: the output intent and Trapped entries are left out	Arquivos PDF/A têm sua própria tentativa de saída: as entradas de tentativa de saída e Trapped são omitidas
+	PDF/X-1a files are CMYK: every colour is converted to the destination (blank: the output intent's CMYK profile), untagged.	Arquivos PDF/X-1a são CMYK: todas as cores são convertidas para o destino (em branco: o perfil CMYK da tentativa de saída), sem marcação.
+	Page Down	Page Down
+	Page Up	Page Up
+	Paint Overlay	Sobreposição de pintura
+	Pane options	Opções do painel
+	Panel Menu	Menu do painel
+	Panel locations are always saved in the workspace.	As posições dos painéis são sempre salvas no espaço de trabalho.
+	Panel or context	Painel ou contexto
+	Paste Width	Largura de colagem
+	Path being drawn	Demarcador sendo desenhado
+	Path list	Lista de demarcadores
+	Pattern Fill	Preenchimento de padrão
+	Percentile:	Percentil:
+	Permissions	Permissões
+	Permissions need a password: without one they are not applied	Permissões exigem uma senha: sem ela, não são aplicadas
+	Perspective Crop To…	Corte em perspectiva para…
+	Perspective crop	Corte em perspectiva
+	Pick a date	Escolher uma data
+	Pick by	Escolher por
+	Picture source	Origem da imagem
+	Pin bar position	Fixar posição da barra
+	Pin the folders you open often.	Fixe as pastas que você abre com frequência.
+	Pinned Folders	Pastas fixadas
+	Pinned folder	Pasta fixada
+	Pixels:	Pixels:
+	Plane corners	Cantos do plano
+	Planes	Planos
+	Play selection	Reproduzir seleção
+	Position of {row}	Posição de {row}
+	Preferences can't be saved	Não é possível salvar as preferências
+	Preferences saved	Preferências salvas
+	Preserve editing capabilities	Preservar recursos de edição
+	Preset Type	Tipo de predefinição
+	Preset actions	Ações da predefinição
+	Preset menu	Menu de predefinições
+	Press Quality	Qualidade de impressão
+	Pressure controls opacity	A pressão controla a opacidade
+	Pressure controls size	A pressão controla o tamanho
+	Preview failed	Falha na visualização
+	Preview unavailable	Visualização indisponível
+	Printer mark type	Tipo de marca de impressão
+	Profile inclusion	Inclusão de perfil
+	Proportional	Proporcional
+	Proportional H	Proporcional A
+	Proportional W	Proporcional L
+	Protractor point	Ponto do transferidor
+	Pulled String Mode	Modo de corda puxada
+	Purples	Roxos
+	R:	R:
+	RAW Develop	Revelação RAW
+	RAW Develop Filter	Filtro de revelação RAW
+	RGB/8	RGB/8
+	Rate	Avaliar
+	Raw files	Arquivos RAW
+	Real-Time Refinement	Refinamento em tempo real
+	Recent file	Arquivo recente
+	Reconstruct	Reconstruir
+	Record a sequence of edits, then play it on any document.	Grave uma sequência de edições e reproduza-a em qualquer documento.
+	Recording	Gravando
+	Recover Unsaved Work	Recuperar trabalho não salvo
+	Reds	Vermelhos
+	Refine Hair	Refinar cabelo
+	Refine Hair needs hair detection, which isn't available yet	Refinar cabelo precisa de detecção de cabelo, que ainda não está disponível
+	Refine Mode	Modo de refinamento
+	Registry name	Nome do registro
+	Remember Settings	Lembrar configurações
+	Rename Brush…	Renomear pincel…
+	Rename Path…	Renomear demarcador…
+	Replace Actions	Substituir ações
+	Replace file	Substituir arquivo
+	Replace it with this document, or cancel and use Save As to keep both.	Substitua-o por este documento ou cancele e use Salvar como para manter ambos.
+	Replace the current actions?	Substituir as ações atuais?
+	Require a password to open the document	Exigir uma senha para abrir o documento
+	Reset Actions	Redefinir ações
+	Reset All	Redefinir tudo
+	Reset All…	Redefinir tudo…
+	Reset Columns	Redefinir colunas
+	Reset Section	Redefinir seção
+	Reset View	Redefinir visualização
+	Reset Zero Point	Redefinir ponto zero
+	Reset bar position	Redefinir posição da barra
+	Reset the brush to the defaults	Redefinir o pincel para os padrões
+	Reset the crop box, image rotation, and aspect ratio settings	Redefinir a caixa de corte, a rotação da imagem e as configurações de proporção
+	Reshape Annotation	Remodelar anotação
+	Resize Annotation	Redimensionar anotação
+	Resize Artboard	Redimensionar prancheta
+	Resize Slice	Redimensionar fatia
+	Resize Windows to Fit	Redimensionar janelas para caber
+	Resize views	Redimensionar visualizações
+	Resolution unit	Unidade de resolução
+	Response curve	Curva de resposta
+	Restore All	Restaurar tudo
+	Restore Defaults	Restaurar padrões
+	Restore every default shortcut in this set?	Restaurar todos os atalhos padrão deste conjunto?
+	Restrict printing, editing and other tasks	Restringir impressão, edição e outras tarefas
+	Revert Set	Reverter conjunto
+	Right handle	Alça direita
+	Roman	Romano
+	Rotate with shape	Girar com a forma
+	Rotation Adaptation	Adaptação de rotação
+	Rotation compass	Bússola de rotação
+	Round	Redondo
+	Rule of Thirds	Regra dos terços
+	Ruler origin	Origem da régua
+	Ruler units	Unidades da régua
+	Run Length	Comprimento de execução
+	Sample All Layers	Amostrar todas as camadas
+	Sample content from part of the image and use it to fill a small area	Amostrar conteúdo de parte da imagem e usá-lo para preencher uma área pequena
+	Sampling Area	Área de amostragem
+	Sampling Area Options	Opções da área de amostragem
+	Sampling Area Overlay	Sobreposição da área de amostragem
+	Save PDF	Salvar PDF
+	Save Path…	Salvar demarcador…
+	Save Settings…	Salvar configurações…
+	Save Set…	Salvar conjunto…
+	Save as New Preset…	Salvar como nova predefinição…
+	Scale X	Escala X
+	Scale Y	Escala Y
+	Scope	Escopo
+	Scratch Sizes	Tamanhos de rascunho
+	Scroll All Windows	Rolar todas as janelas
+	Scroll down	Rolar para baixo
+	Scroll left	Rolar para a esquerda
+	Scroll right	Rolar para a direita
+	Scroll up	Rolar para cima
+	Scrubby Zoom	Zoom contínuo
+	Seafoam	Verde-água
+	Search Tools	Pesquisar ferramentas
+	Search by key	Pesquisar por tecla
+	Search commands	Pesquisar comandos
+	Search commands, tools and panels…	Pesquisar comandos, ferramentas e painéis…
+	Search icons	Pesquisar ícones
+	Search menus	Pesquisar menus
+	Search settings	Pesquisar configurações
+	Search:	Pesquisar:
+	Sections	Seções
+	Select Annotations	Selecionar anotações
+	Select Subject	Selecionar assunto
+	Select a command first	Selecione um comando primeiro
+	Select a command to see and change its shortcuts	Selecione um comando para ver e alterar seus atalhos
+	Select and Mask	Selecionar e aplicar máscara
+	Selected Areas	Áreas selecionadas
+	Selected stop	Parada selecionada
+	Selection end	Fim da seleção
+	Selection start	Início da seleção
+	Set Clone Source	Definir origem de clonagem
+	Set additional Crop options	Definir opções adicionais de corte
+	Set additional shape and path options	Definir opções adicionais de forma e demarcador
+	Set as default	Definir como padrão
+	Set name:	Nome do conjunto:
+	Set shape fill type	Definir tipo de preenchimento da forma
+	Set shape stroke type	Definir tipo de traçado da forma
+	Set the overlay options for the Crop tool	Definir as opções de sobreposição da ferramenta Cortar
+	Set {row} as History Brush Source	Definir {row} como origem do Pincel do histórico
+	Shadow Clipping Warning (U)	Aviso de corte de sombras (U)
+	Shadow Split	Divisão de sombras
+	Shadows Tint	Tonalidade das sombras
+	Shape properties	Propriedades da forma
+	Shares a shortcut with another command	Compartilha um atalho com outro comando
+	Sharpening	Nitidez
+	Shift Edge	Deslocar borda
+	Show Backdrop	Mostrar pano de fundo
+	Show Cropped Area	Mostrar área cortada
+	Show Sampling Area	Mostrar área de amostragem
+	Show Search Bar	Mostrar barra de pesquisa
+	Show dialog during playback	Mostrar caixa de diálogo durante a reprodução
+	Show dialog during playback: {row}	Mostrar caixa de diálogo durante a reprodução: {row}
+	Show in one column	Mostrar em uma coluna
+	Show in two columns	Mostrar em duas colunas
+	Show more	Mostrar mais
+	Show the whole path	Mostrar o demarcador inteiro
+	Show {row}	Mostrar {row}
+	Sides	Lados
+	Skip Tour	Pular tour
+	Slice Background Color	Cor de fundo da fatia
+	Slice Type	Tipo de fatia
+	Slice commands	Comandos de fatia
+	Slices are locked (View › Lock Slices)	As fatias estão bloqueadas (Exibir › Bloquear fatias)
+	Slider	Controle deslizante
+	Smaller Thumbnails	Miniaturas menores
+	Smallest File Size	Menor tamanho de arquivo
+	Smart Radius	Raio inteligente
+	Smooth	Suave
+	Smoothing	Suavização
+	Smoothing options	Opções de suavização
+	Snap to Origin	Ajustar à origem
+	Some preferences were reset	Algumas preferências foram redefinidas
+	Source:	Origem:
+	Star Ratio	Proporção da estrela
+	Star ratio	Proporção da estrela
+	Start point	Ponto inicial
+	Start, free	Início, livre
+	Std Dev:	Desvio padrão:
+	Still rendering…	Ainda renderizando…
+	Stop color	Cor da parada
+	Stop playing/recording	Parar reprodução/gravação
+	Straight	Reto
+	Straighten	Endireitar
+	Straighten Layer	Endireitar camada
+	Straighten the image by drawing a line on it	Endireitar a imagem desenhando uma linha sobre ela
+	Stroke Catch-up	Recuperação do traçado
+	Stroke Path…	Traçar demarcador…
+	Stroke color	Cor do traçado
+	Stroke path with brush	Traçar demarcador com pincel
+	Stroke preview	Visualização do traçado
+	Stroke style	Estilo do traçado
+	Stroke width	Largura do traçado
+	Subsample	Subamostragem
+	Subset fonts below	Incorporar subconjunto de fontes abaixo de
+	Summarize…	Resumir…
+	Super	Super
+	Swaps height and width	Troca altura e largura
+	Take It	Aceitar
+	Taken from other commands	Tirados de outros comandos
+	The app	O aplicativo
+	The current workspace can't be deleted.	Não é possível excluir o espaço de trabalho atual.
+	The file is larger than a keyboard shortcut set can be.	O arquivo é maior do que um conjunto de atalhos de teclado pode ser.
+	The file is missing	O arquivo não foi encontrado
+	The file is too large	O arquivo é grande demais
+	The name is empty, too long or has control characters	O nome está vazio, é longo demais ou tem caracteres de controle
+	The open and permissions passwords must differ	As senhas de abertura e de permissões devem ser diferentes
+	The picture could not be made	Não foi possível criar a imagem
+	The picture could not be read	Não foi possível ler a imagem
+	The set was not found	O conjunto não foi encontrado
+	The shape's position is out of range	A posição da forma está fora do intervalo
+	The thumbnail could not be made	Não foi possível criar a miniatura
+	There are too many sets	Há conjuntos demais
+	These settings aren't available yet.	Estas configurações ainda não estão disponíveis.
+	These settings can't be applied yet.	Estas configurações ainda não podem ser aplicadas.
+	This command is unknown	Este comando é desconhecido
+	This is not a craft-keymap file	Este não é um arquivo de mapa de teclas
+	This is not a shortcut set file	Este não é um arquivo de conjunto de atalhos
+	This name can't be used.	Este nome não pode ser usado.
+	This plane's perspective is invalid	A perspectiva deste plano é inválida
+	This plane's perspective is questionable	A perspectiva deste plano é questionável
+	This saved text is not a shortcut and is not used.	Este texto salvo não é um atalho e não é usado.
+	Tile picture as texture	Ladrilhar imagem como textura
+	Timing	Tempo
+	Tip angle and roundness	Ângulo e arredondamento da ponta
+	Title Bar	Barra de título
+	Tone zones	Zonas de tom
+	Too many clone strokes: apply Vanishing Point first	Traçados de clonagem demais: aplique o Ponto de fuga primeiro
+	Too many shortcuts are assigned	Há atalhos demais atribuídos
+	Top handle	Alça superior
+	Top left corner	Canto superior esquerdo
+	Top left handle	Alça superior esquerda
+	Top right corner	Canto superior direito
+	Top right handle	Alça superior direita
+	Transparent (default)	Transparente (padrão)
+	Trim mark weight	Espessura da marca de corte
+	URL	URL
+	Uncached Refresh	Atualização sem cache
+	Unconstrained	Sem restrição
+	Undo Changes	Desfazer alterações
+	Undo History	Histórico de desfazer
+	Unlock: picking a preset replaces these settings	Desbloquear: escolher uma predefinição substitui estas configurações
+	Unrated	Sem avaliação
+	Unreadable	Ilegível
+	Update layer comp (visibility, position and appearance)	Atualizar composição de camadas (visibilidade, posição e aparência)
+	Update the current brush with these settings	Atualizar o pincel atual com estas configurações
+	Updating preview	Atualizando visualização
+	Use	Usar
+	Use Classic Mode	Usar modo clássico
+	Use Measurement Scale	Usar escala de medida
+	Use document bleed settings	Usar configurações de sangria do documento
+	Use finite lengths and a positive pattern total	Use comprimentos finitos e um total de padrão positivo
+	Use these settings for new arrows	Usar estas configurações para novas setas
+	Useful mixer brush combinations	Combinações úteis de pincel misturador
+	Uses the foreground and background colors.	Usa as cores de primeiro plano e de fundo.
+	Vanishing Point	Ponto de fuga
+	Vanishing Point options	Opções do Ponto de fuga
+	Vectorscope	Vetorscópio
+	Vertical guide	Guia vertical
+	Vertical ruler	Régua vertical
+	Vertical scroll bar	Barra de rolagem vertical
+	View Mode	Modo de exibição
+	View Options	Opções de exibição
+	View PDF after saving	Exibir PDF após salvar
+	Vignette	Vinheta
+	Vignette Highlights	Realces da vinheta
+	Visibility of {row}	Visibilidade de {row}
+	Visibility {row}	Visibilidade {row}
+	Visible area horizontal position	Posição horizontal da área visível
+	Visible area vertical position	Posição vertical da área visível
+	W x H x Resolution	L x A x Resolução
+	Whole frame	Quadro inteiro
+	Whole perspective crop	Corte em perspectiva inteiro
+	Width (points)	Largura (pontos)
+	Will change	Será alterado
+	Win	Win
+	With Shortcut	Com atalho
+	Work Path	Demarcador de trabalho
+	Work without a window	Trabalhar sem janela
+	X (points)	X (pontos)
+	Y (points)	Y (pontos)
+	Year	Ano
+	Yellows	Amarelos
+	Zoom direction	Direção do zoom
+	above	acima
+	access was denied	o acesso foi negado
+	auto slice	fatia automática
+	bottom-left corner	canto inferior esquerdo
+	bottom-right corner	canto inferior direito
+	empty shortcut	atalho vazio
+	in a context that is not imported	em um contexto que não foi importado
+	key sequences are not supported	sequências de teclas não são compatíveis
+	layer slice	fatia de camada
+	more than one command fits	mais de um comando se aplica
+	no command has this name	nenhum comando tem este nome
+	numeric keypad key read as main key	tecla do teclado numérico lida como tecla principal
+	of characters used	de caracteres usados
+	only a command of the other kind fits (tool or menu command)	só se aplica um comando do outro tipo (ferramenta ou comando de menu)
+	picked	escolhido
+	pixels per slice	pixels por fatia
+	ppi	ppi
+	press keys	pressione as teclas
+	px/cm	px/cm
+	px/in	px/in
+	rejected	rejeitado
+	reserved by the system	reservado pelo sistema
+	slices, evenly spaced	fatias, espaçadas uniformemente
+	taken by a later entry	ocupado por uma entrada posterior
+	the file system reported an error	o sistema de arquivos relatou um erro
+	the file was not found	o arquivo não foi encontrado
+	the scope is unknown	o escopo é desconhecido
+	the scope name is not valid	o nome do escopo não é válido
+	the set's shortcuts could not be added	não foi possível adicionar os atalhos do conjunto
+	the shortcut has no key	o atalho não tem tecla
+	the shortcut is too long	o atalho é longo demais
+	the shortcuts could not be removed	não foi possível remover os atalhos
+	this is not available here	isto não está disponível aqui
+	top-left corner	canto superior esquerdo
+	top-right corner	canto superior direito
+	user slice	fatia do usuário
+	…	…
+	↑↓ navigate  Enter run  Esc close	↑↓ navegar  Enter executar  Esc fechar

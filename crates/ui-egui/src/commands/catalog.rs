@@ -2,7 +2,6 @@
 //! menu-only id, and one [`CommandState`] row per command, so the menus, the palette and the shortcuts read one
 //! enabled, checked and hint rule.
 
-use std::sync::OnceLock;
 
 use craft::keymap::{Key, Mods};
 use craft::menu::Chord;
@@ -43,8 +42,10 @@ const CATALOG_ONLY: &[(&str, &str, &str)] = &[
 /// Commands whose chords and rows are the framework's clipboard commands.
 const FRAMEWORK_EDIT: &[&str] = &["edit.copy", "edit.paste"];
 
-static CATALOG_WIN: OnceLock<Option<AppCatalog>> = OnceLock::new();
-static CATALOG_MAC: OnceLock<Option<AppCatalog>> = OnceLock::new();
+/// The built catalog and the language code its labels are in.
+type CachedCatalog = std::sync::Mutex<Option<(&'static str, Option<AppCatalog>)>>;
+static CATALOG_WIN: CachedCatalog = std::sync::Mutex::new(None);
+static CATALOG_MAC: CachedCatalog = std::sync::Mutex::new(None);
 
 /// What a command is to the keymap: a toggle or a radio choice for the ones that carry a checked state.
 fn kind_of(id: &str) -> CommandKind {
@@ -58,6 +59,7 @@ fn kind_of(id: &str) -> CommandKind {
     }
 }
 
+/// Labels are translated into the interface language when the catalog is built (once per run).
 /// The catalog's rows, for the chords of macOS (`mac`) or of the other platforms. A row an earlier one already
 /// has the id of is left out, so the catalog never refuses two defs of one id.
 pub(crate) fn catalog(mac: bool) -> Result<AppCatalog, CommandDefError> {
@@ -76,7 +78,7 @@ pub(crate) fn catalog(mac: bool) -> Result<AppCatalog, CommandDefError> {
         defs.push(chords.into_iter().fold(def, |def, chord| def.with_default(Binding::new(chord))));
     };
     for spec in engine::COMMANDS.iter().filter(|s| !FRAMEWORK_EDIT.contains(&s.id)) {
-        let mut def = CommandDef::new(CommandRef::new(spec.id), spec.label, Scope::app());
+        let mut def = CommandDef::new(CommandRef::new(spec.id), crate::i18n::menu_label(spec.id, spec.label), Scope::app());
         if !spec.icon.is_empty() {
             def = def.with_icon(spec.icon);
         }
@@ -85,10 +87,10 @@ pub(crate) fn catalog(mac: bool) -> Result<AppCatalog, CommandDefError> {
         push(def, chords);
     }
     for (id, label, shortcut) in EXTRA.iter().filter(|(id, ..)| !FRAMEWORK_EDIT.contains(id)) {
-        push(CommandDef::new(CommandRef::new(*id), *label, Scope::app()), shortcut.and_then(menus::chord).into_iter().collect());
+        push(CommandDef::new(CommandRef::new(*id), crate::i18n::menu_label(id, label), Scope::app()), shortcut.and_then(menus::chord).into_iter().collect());
     }
     for (id, label, icon) in CATALOG_ONLY {
-        let mut def = CommandDef::new(CommandRef::new(*id), *label, Scope::app()).with_icon(*icon);
+        let mut def = CommandDef::new(CommandRef::new(*id), crate::i18n::menu_label(id, label), Scope::app()).with_icon(*icon);
         if *id == DOCUMENT {
             // Window ▸ switching tabs stays available under the full-screen prompt (gated still blocks it under other modals).
             def = def.with_modal(ModalRule::Always);
@@ -96,7 +98,9 @@ pub(crate) fn catalog(mac: bool) -> Result<AppCatalog, CommandDefError> {
         push(def, Vec::new());
     }
     // The platform catalogs have different bindings, so switching between them rebuilds the keymap.
-    AppCatalog::new(defs, u64::from(mac))
+    // The revision tells the runtime to take the new catalog: the platform and the language its labels are in.
+    let lang = crate::i18n::current().code().bytes().fold(0u64, |h, b| h.wrapping_mul(31).wrapping_add(u64::from(b)));
+    AppCatalog::new(defs, (lang << 1) | u64::from(mac))
 }
 
 /// The chords a registry command takes beside its own shortcut: Alt+← / Alt+→ (⌥ on macOS) go back and forward
@@ -113,10 +117,16 @@ fn second_chords(id: &str) -> Vec<Chord> {
     }
 }
 
-/// The catalog for this platform's chords, built once.
+/// The catalog for this platform's chords in the current interface language, built again only when the language
+/// changes (its labels are translated, and the first frame can run before the saved language is applied).
 pub(crate) fn shared_catalog(mac: bool) -> Option<AppCatalog> {
     let cell = if mac { &CATALOG_MAC } else { &CATALOG_WIN };
-    cell.get_or_init(|| catalog(mac).ok()).clone()
+    let lang = crate::i18n::current().code();
+    let mut cached = cell.lock().unwrap_or_else(std::sync::PoisonError::into_inner);
+    if cached.as_ref().is_none_or(|(code, _)| *code != lang) {
+        *cached = Some((lang, catalog(mac).ok()));
+    }
+    cached.as_ref().and_then(|(_, catalog)| catalog.clone())
 }
 
 /// The command state for this frame: the gate, the catalog and a state row for every command. The rows go into the

@@ -286,6 +286,14 @@ fn select_strip_tab(app: &mut Pdf2dApp, tab: StripTab) {
 }
 
 fn handle_strip_output(app: &mut Pdf2dApp, ui: &egui::Ui, place: Place, entries: &[StripEntry], output: TabStripOutput<StripTab>) {
+    // The strip's empty room is title bar: a drag there moves the window, a double click maximizes or restores it.
+    if output.empty_drag {
+        ui.ctx().send_viewport_cmd(egui::ViewportCommand::StartDrag);
+    }
+    if output.empty_double {
+        let maximized = ui.ctx().input(|i| i.viewport().maximized.unwrap_or(false));
+        ui.ctx().send_viewport_cmd(egui::ViewportCommand::Maximized(!maximized));
+    }
     for event in output.response.events {
         match event {
             CollectionEvent::Selection(SelectionChange::Set(keys)) => {
