@@ -77,4 +77,7 @@ jobs:
 
           2D Tecnologia · https://2dtecnologia.com
           "@
-          gh release create "v$v" (Get-ChildItem dist/release -File).FullName --title "2D PDF $v" --notes $notes
+          $files = (Get-ChildItem dist/release -File).FullName
+          gh release view "v$v" *> $null
+          if ($LASTEXITCODE -eq 0) { gh release upload "v$v" $files --clobber }
+          else { gh release create "v$v" $files --title "2D PDF $v" --notes $notes }
