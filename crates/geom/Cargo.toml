@@ -1,0 +1,11 @@
+[package]
+name = "pdf2d-geom"
+description = "Geometry primitives for 2D PDF (points, rects, page transforms)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]

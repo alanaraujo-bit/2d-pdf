@@ -1,0 +1,6 @@
+2D PDF app icon (pdf2d.svg, pdf2d-small.svg and every file derived from them in this directory:
+pdf2d-1024.png, pdf2d.icns, pdf2d.ico, hicolor/).
+
+Original artwork by 2D Tecnologia (https://2dtecnologia.com): the "2D" mark on the brand gradient.
+It carries the 2D Tecnologia trademark and is not covered by the software licence of this
+repository; see docs/brand/LICENSE-brand.txt.

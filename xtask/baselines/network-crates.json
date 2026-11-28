@@ -1,0 +1,86 @@
+[
+  {
+    "crate": "pdf2d-cli",
+    "name": "hyper",
+    "reachable": true,
+    "path": "pdf2d-cli -> craft -> craft-print -> winprint -> reqwest -> hyper"
+  },
+  {
+    "crate": "pdf2d-cli",
+    "name": "reqwest",
+    "reachable": true,
+    "path": "pdf2d-cli -> craft -> craft-print -> winprint -> reqwest"
+  },
+  {
+    "crate": "pdf2d-cli",
+    "name": "socket2",
+    "reachable": true,
+    "path": "pdf2d-cli -> craft -> craft-platform -> wasm-bindgen-futures -> tokio -> socket2"
+  },
+  {
+    "crate": "pdf2d-cli",
+    "name": "tokio",
+    "reachable": true,
+    "path": "pdf2d-cli -> craft -> craft-platform -> wasm-bindgen-futures -> tokio"
+  },
+  {
+    "crate": "pdf2d-cli",
+    "name": "ureq",
+    "reachable": true,
+    "path": "pdf2d-cli -> craft -> craft-update -> ureq"
+  },
+  {
+    "crate": "pdf2d-automation",
+    "name": "hyper",
+    "reachable": true,
+    "path": "pdf2d-automation -> craft -> craft-print -> winprint -> reqwest -> hyper"
+  },
+  {
+    "crate": "pdf2d-automation",
+    "name": "reqwest",
+    "reachable": true,
+    "path": "pdf2d-automation -> craft -> craft-print -> winprint -> reqwest"
+  },
+  {
+    "crate": "pdf2d-automation",
+    "name": "socket2",
+    "reachable": true,
+    "path": "pdf2d-automation -> craft -> craft-platform -> wasm-bindgen-futures -> tokio -> socket2"
+  },
+  {
+    "crate": "pdf2d-automation",
+    "name": "tokio",
+    "reachable": true,
+    "path": "pdf2d-automation -> craft -> craft-platform -> wasm-bindgen-futures -> tokio"
+  },
+  {
+    "crate": "pdf2d-automation",
+    "name": "ureq",
+    "reachable": true,
+    "path": "pdf2d-automation -> craft -> craft-update -> ureq"
+  },
+  {
+    "crate": "pdf2d-engine",
+    "name": "hyper",
+    "reachable": true,
+    "path": "pdf2d-engine -> pdf2d-print -> winprint -> reqwest -> hyper"
+  },
+  {
+    "crate": "pdf2d-engine",
+    "name": "reqwest",
+    "reachable": true,
+    "path": "pdf2d-engine -> pdf2d-print -> winprint -> reqwest"
+  },
+  {
+    "crate": "pdf2d-engine",
+    "name": "socket2",
+    "reachable": true,
+    "path": "pdf2d-engine -> pdf2d-print -> winprint -> reqwest -> hyper-util -> socket2"
+  },
+  {
+    "crate": "pdf2d-engine",
+    "name": "tokio",
+    "reachable": true,
+    "path": "pdf2d-engine -> pdf2d-print -> winprint -> reqwest -> tokio"
+  }
+]

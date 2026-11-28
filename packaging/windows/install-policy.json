@@ -1,0 +1,329 @@
+{
+  "id": "pdf2d",
+  "name": "2D PDF",
+  "upgradeCode": "BF95B421-E055-4FA1-8EB7-FC5E54A625B0",
+  "sources": [
+    "pdf2d.wxs",
+    "installer-ui.wxs"
+  ],
+  "icon": "assets/app-icon/pdf2d.ico",
+  "localization": [],
+  "extensions": [],
+  "payloads": [
+    "LICENSE-APACHE",
+    "LICENSE-MIT",
+    "LICENSE-document.txt",
+    "NOTICE",
+    "pdf2d-cli.exe",
+    "pdf2d.exe"
+  ],
+  "registry": [
+    [
+      "-1",
+      "Software\\Microsoft\\Windows\\CurrentVersion\\App Paths\\pdf2d.exe",
+      "",
+      "[#Pdf2dExe]"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Pdf2d.Document",
+      "",
+      "PDF Document"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Pdf2d.Document\\DefaultIcon",
+      "",
+      "\"[#Pdf2dExe]\",-2"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Pdf2d.Document\\shell\\open\\command",
+      "",
+      "\"[#Pdf2dExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Pdf2d.Document",
+      "TypeOverlay",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\.pdf\\OpenWithProgids",
+      "Pdf2d.Document",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pdf2d.exe",
+      "FriendlyAppName",
+      "2D PDF"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pdf2d.exe\\DefaultIcon",
+      "",
+      "\"[#Pdf2dExe]\",-2"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pdf2d.exe\\SupportedTypes",
+      ".pdf",
+      ""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\Applications\\pdf2d.exe\\shell\\open\\command",
+      "",
+      "\"[#Pdf2dExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\2D PDF\\Capabilities",
+      "ApplicationName",
+      "2D PDF"
+    ],
+    [
+      "-1",
+      "Software\\2D PDF\\Capabilities",
+      "ApplicationDescription",
+      "Leitor e editor de PDF da 2D Tecnologia"
+    ],
+    [
+      "-1",
+      "Software\\2D PDF\\Capabilities",
+      "ApplicationIcon",
+      "[#Pdf2dExe],0"
+    ],
+    [
+      "-1",
+      "Software\\2D PDF\\Capabilities\\FileAssociations",
+      ".pdf",
+      "Pdf2d.Document"
+    ],
+    [
+      "-1",
+      "Software\\RegisteredApplications",
+      "2D PDF",
+      "Software\\2D PDF\\Capabilities"
+    ],
+    [
+      "-1",
+      "Software\\2D PDF\\Shortcuts",
+      "StartMenu",
+      "#1"
+    ],
+    [
+      "-1",
+      "Software\\2D PDF\\Shortcuts",
+      "Desktop",
+      "#1"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.pdf\\shell\\Pdf2d.Edit",
+      "",
+      "Editar com o 2D PDF"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.pdf\\shell\\Pdf2d.Edit",
+      "Icon",
+      "\"[#Pdf2dExe]\",0"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.pdf\\shell\\Pdf2d.Edit",
+      "MultiSelectModel",
+      "Document"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.pdf\\shell\\Pdf2d.Edit\\command",
+      "",
+      "\"[#Pdf2dExe]\" \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.png\\shell\\Pdf2d.CreatePdf",
+      "",
+      "Criar PDF com o 2D PDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.png\\shell\\Pdf2d.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.png\\shell\\Pdf2d.CreatePdf\\command",
+      "",
+      "\"[#Pdf2dExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpg\\shell\\Pdf2d.CreatePdf",
+      "",
+      "Criar PDF com o 2D PDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpg\\shell\\Pdf2d.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpg\\shell\\Pdf2d.CreatePdf\\command",
+      "",
+      "\"[#Pdf2dExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpeg\\shell\\Pdf2d.CreatePdf",
+      "",
+      "Criar PDF com o 2D PDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpeg\\shell\\Pdf2d.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpeg\\shell\\Pdf2d.CreatePdf\\command",
+      "",
+      "\"[#Pdf2dExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.tif\\shell\\Pdf2d.CreatePdf",
+      "",
+      "Criar PDF com o 2D PDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.tif\\shell\\Pdf2d.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.tif\\shell\\Pdf2d.CreatePdf\\command",
+      "",
+      "\"[#Pdf2dExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.tiff\\shell\\Pdf2d.CreatePdf",
+      "",
+      "Criar PDF com o 2D PDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.tiff\\shell\\Pdf2d.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.tiff\\shell\\Pdf2d.CreatePdf\\command",
+      "",
+      "\"[#Pdf2dExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.gif\\shell\\Pdf2d.CreatePdf",
+      "",
+      "Criar PDF com o 2D PDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.gif\\shell\\Pdf2d.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.gif\\shell\\Pdf2d.CreatePdf\\command",
+      "",
+      "\"[#Pdf2dExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.bmp\\shell\\Pdf2d.CreatePdf",
+      "",
+      "Criar PDF com o 2D PDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.bmp\\shell\\Pdf2d.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.bmp\\shell\\Pdf2d.CreatePdf\\command",
+      "",
+      "\"[#Pdf2dExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jp2\\shell\\Pdf2d.CreatePdf",
+      "",
+      "Criar PDF com o 2D PDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jp2\\shell\\Pdf2d.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jp2\\shell\\Pdf2d.CreatePdf\\command",
+      "",
+      "\"[#Pdf2dExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.j2k\\shell\\Pdf2d.CreatePdf",
+      "",
+      "Criar PDF com o 2D PDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.j2k\\shell\\Pdf2d.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.j2k\\shell\\Pdf2d.CreatePdf\\command",
+      "",
+      "\"[#Pdf2dExe]\" --create-images \"%1\""
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpx\\shell\\Pdf2d.CreatePdf",
+      "",
+      "Criar PDF com o 2D PDF\u2026"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpx\\shell\\Pdf2d.CreatePdf",
+      "MultiSelectModel",
+      "Single"
+    ],
+    [
+      "-1",
+      "Software\\Classes\\SystemFileAssociations\\.jpx\\shell\\Pdf2d.CreatePdf\\command",
+      "",
+      "\"[#Pdf2dExe]\" --create-images \"%1\""
+    ]
+  ],
+  "mode": "dualScope"
+}

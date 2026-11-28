@@ -1,0 +1,5 @@
+2D Tecnologia brand assets
+
+The 2D Tecnologia name, the "2D" mark and the logos in this directory are trademarks of
+2D Tecnologia (https://2dtecnologia.com). They are not open source and are not covered by the
+software licence of this repository. They may be used only unmodified, within 2D PDF.

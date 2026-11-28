@@ -1,0 +1,37 @@
+[package]
+name = "pdf2d-redact"
+description = "Redaction (architecture §11.2): marks, apply (glyphs, images, vectors, XObjects, annotations, fields), verification"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+aho-corasick = "1"
+pdf2d-cos = { workspace = true }
+pdf2d-content = { workspace = true }
+pdf2d-fonts = { workspace = true }
+# The usable-quad rule `/QuadPoints` readers share.
+pdf2d-geom = { workspace = true }
+pdf2d-model = { workspace = true }
+pdf2d-forms = { workspace = true }
+pdf2d-edit = { workspace = true }
+pdf2d-annot = { workspace = true }
+pdf2d-xfa = { workspace = true }
+# CCITT Group 4 and JBIG2 encoding for cleared one-bit images.
+pdf2d-filters = { workspace = true }
+regex = { workspace = true }
+thiserror = { workspace = true }
+# NFKC for the metadata check; already in the build through pdf2d-crypt (stringprep).
+unicode-normalization = "0.1"
+# Reads the PDF/A and PDF/UA identification by namespace.
+craft-xml = { workspace = true }
+sha2 = "0.11"
+
+[dev-dependencies]
+pdf2d-testkit = { workspace = true }
+# The redacted page is rendered in `tests::a_page_whose_pruned_pattern_is_still_selected_renders`:
+# layer 3 from layer 4, a dev dependency only.
+pdf2d-render = { workspace = true }

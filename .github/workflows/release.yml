@@ -1,0 +1,80 @@
+name: Release
+
+# Push a tag `vX.Y.Z` (matching [workspace.package] version in Cargo.toml) to build the Windows
+# installer and publish it. Installed copies of 2D PDF find the new release through the GitHub
+# releases of this repository and update themselves (the MSI is verified against SHA256SUMS.txt).
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Read version
+        id: version
+        shell: pwsh
+        run: |
+          $inPkg = $false; $v = $null
+          foreach ($line in Get-Content Cargo.toml) {
+            if ($line -match '^\s*\[') { $inPkg = ($line.Trim() -eq '[workspace.package]'); continue }
+            if ($inPkg -and $line -match '^\s*version\s*=\s*"([^"]+)"') { $v = $Matches[1]; break }
+          }
+          if (-not $v) { throw 'no [workspace.package] version in Cargo.toml' }
+          if ($env:GITHUB_REF_TYPE -eq 'tag' -and $env:GITHUB_REF_NAME -ne "v$v") {
+            throw "tag $env:GITHUB_REF_NAME does not match Cargo.toml version $v"
+          }
+          "version=$v" >> $env:GITHUB_OUTPUT
+
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+
+      - uses: Swatinem/rust-cache@v2
+
+      - name: Install WiX v5
+        run: dotnet tool install --global wix --version 5.0.2
+
+      - name: Build installer and portable zip
+        shell: pwsh
+        env:
+          PDF2D_VERSION: ${{ steps.version.outputs.version }}
+        run: pwsh packaging/windows/package.ps1 -Arch x64
+
+      - name: Checksums
+        shell: pwsh
+        run: |
+          Set-Location dist/release
+          Get-ChildItem -File | Where-Object { $_.Extension -in '.msi', '.zip' } |
+            ForEach-Object { "{0}  {1}" -f (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLower(), $_.Name } |
+            Set-Content -Encoding ascii SHA256SUMS.txt
+          Get-Content SHA256SUMS.txt
+
+      - name: Publish release
+        if: github.ref_type == 'tag'
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $v = '${{ steps.version.outputs.version }}'
+          $notes = @"
+          ## 2D PDF $v
+
+          **Instalar:** baixe ``pdf2d-$v-windows-x64.msi`` e execute.
+          **Já usa o 2D PDF?** Não precisa baixar nada: o aplicativo avisa e se atualiza sozinho
+          (ou use Ajuda ▸ Verificar atualizações).
+
+          2D Tecnologia · https://2dtecnologia.com
+          "@
+          gh release create "v$v" (Get-ChildItem dist/release -File).FullName --title "2D PDF $v" --notes $notes

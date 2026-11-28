@@ -1,0 +1,47 @@
+[package]
+name = "pdf2d-automation"
+description = "Agent control for 2D PDF: a headless tool set over the engine and an MCP server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+pdf2d-engine = { workspace = true }
+# The framework, through its facade: `craft::atomic` for crash-safe writes.
+craft = { workspace = true, features = ["atomic"] }
+pdf2d-cos = { workspace = true }
+pdf2d-render = { workspace = true }
+pdf2d-organize = { workspace = true }
+pdf2d-platform = { workspace = true }
+craft-prc = { workspace = true }
+pdf2d-prc-render = { workspace = true }
+serde_json = { workspace = true }
+sha2 = "0.11"
+tempfile = "3.27"
+base64 = { version = "0.23", optional = true }
+craft-jsonrpc = { workspace = true, optional = true }
+craft-mcp-server = { workspace = true, optional = true }
+
+
+[features]
+default = ["mcp"]
+# The MCP server module. Opt-in at run time either way; disable to leave it out of the build.
+mcp = ["dep:base64", "dep:craft-jsonrpc", "dep:craft-mcp-server"]
+
+[dev-dependencies]
+# Synthetic printer profiles for the app-managed print colour tests.
+craft-cms = { workspace = true }
+craft-image-codecs = { workspace = true }
+# Word exports read back as Word reads them.
+craft-docx = { workspace = true }
+craft-wordmodel = { workspace = true }
+pdf2d-fonts = { workspace = true }
+flate2.workspace = true
+pdf2d-model = { workspace = true }
+pdf2d-xfa = { workspace = true }
+
+[target.'cfg(target_os = "macos")'.dev-dependencies]
+rustix = { version = "1", features = ["fs"] }

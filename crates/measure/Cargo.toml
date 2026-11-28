@@ -1,0 +1,20 @@
+[package]
+name = "pdf2d-measure"
+description = "Calibrated 2D PDF measurements, viewports and snapping"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+pdf2d-cos = { workspace = true }
+pdf2d-model = { workspace = true }
+pdf2d-content = { workspace = true }
+pdf2d-annot = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
+
+[dev-dependencies]
+pdf2d-testkit = { workspace = true }

@@ -1,0 +1,5 @@
+2D PDF document icon (pdf2d-document.svg and pdf2d-document.ico).
+
+Original artwork by 2D Tecnologia (https://2dtecnologia.com): a page with the "2D" mark and a
+"PDF" band. It carries the 2D Tecnologia trademark and is not covered by the software licence of
+this repository; see docs/brand/LICENSE-brand.txt.

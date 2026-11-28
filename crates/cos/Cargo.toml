@@ -1,0 +1,21 @@
+[package]
+name = "pdf2d-cos"
+description = "PDF object layer: lazy tolerant parsing, copy-on-write edits, incremental and full saving"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+craft-pdf = { workspace = true }
+
+[dev-dependencies]
+pdf2d-crypt = { workspace = true }
+pdf2d-filters = { workspace = true }
+pdf2d-oracle = { workspace = true }
+pdf2d-testkit = { workspace = true }
+serde_json = { workspace = true }
+proptest = { workspace = true }
+hayro-syntax = { workspace = true }

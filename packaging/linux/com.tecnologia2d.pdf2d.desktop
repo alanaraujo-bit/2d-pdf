@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=2D PDF
+GenericName=PDF Editor
+Comment=Read, organize, combine, split and secure PDFs
+Exec=pdf2d %U
+TryExec=pdf2d
+Icon=com.tecnologia2d.pdf2d
+Terminal=false
+StartupNotify=true
+StartupWMClass=com.tecnologia2d.pdf2d
+Categories=Office;Viewer;
+Keywords=pdf;viewer;editor;annotate;sign;forms;merge;split;
+MimeType=application/pdf;
